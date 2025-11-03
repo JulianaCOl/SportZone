@@ -207,10 +207,10 @@ tbody tr:last-child{
 
 footer{
     text-align: center;
-    padding: 24px;
-    background: #485264;
+    padding: 90px;
+    background: #1f2937;
     color:#fff;
-    border-top: 1px solid #fff;
+    border-top: 1px solid #1f2937;
     font-size: 0.9rem;
 }
 
